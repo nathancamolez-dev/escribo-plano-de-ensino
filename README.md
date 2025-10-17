@@ -1,17 +1,40 @@
-# Escribo - Gerador de Planos de Aula
+# Escribo - Gerador de Planos de Aula 📝
 
-Bem-vindo ao Escribo, um projeto que consiste em um frontend e um backend para gerar planos de aula.
+Bem-vindo ao Escribo! Este projeto foi criado para facilitar a vida de um educador, automatizando a criação de um plano de aula personalizado com o poder da inteligência artificial.
 
-## Visão Geral
+##  Sobre o Projeto
 
-Este repositório contém duas aplicações principais:
+O Escribo é uma aplicação web completa, dividida em duas partes principais:
 
--   `frontend`: Uma aplicação Next.js que fornece a interface de usuário para criar e visualizar planos de aula.
--   `backend`: Uma API Node.js que lida com a lógica de negócios e a comunicação com serviços de terceiros para gerar o conteúdo dos planos de aula.
+-   **`frontend`**: Uma interface moderna e intuitiva construída com Next.js, onde o usuário pode inserir o tema e os requisitos para gerar um novo plano de aula.
+-   **`backend`**: Uma API robusta em Node.js com Fastify, responsável por processar as solicitações, se comunicar com a API do Google Gemini para gerar o conteúdo e gerenciar os dados.
 
-## Como Iniciar
+##  Tecnologias Utilizadas
 
-Cada aplicação (frontend e backend) tem seu próprio `README.md` com instruções detalhadas sobre como configurar, executar e fazer o deploy.
+Este projeto utiliza tecnologias de ponta para garantir uma experiência de desenvolvimento e uso excepcionais.
 
--   **Para o Frontend:** Navegue até o diretório `frontend` e siga as instruções no [README.md do Frontend](./frontend/README.md).
--   **Para o Backend:** Navegue até o diretório `backend` e siga as instruções no [README.md do Backend](./backend/README.md).
+| Frontend | Backend |
+| :--- | :--- |
+| [Next.js](https://nextjs.org/) | [Node.js](https://nodejs.org/en) |
+| [React](https://react.dev/) | [Fastify](https://fastify.dev/) |
+| [TypeScript](https://www.typescriptlang.org/) | [TypeScript](https://www.typescriptlang.org/) |
+| [Tailwind CSS](https://tailwindcss.com/) | [Zod](https://zod.dev/) |
+| [Shadcn/ui](https://ui.shadcn.com/) | [Swagger](https://swagger.io/) |
+| | [Google Gemini](https://gemini.google.com/) |
+| | [Supabase](https://supabase.io/) |
+
+##  Como Começar
+
+Cada parte da aplicação (`frontend` e `backend`) possui seu próprio `README.md` com um guia detalhado de instalação e execução.
+
+-   **Para o Frontend:** Navegue até a pasta `frontend` e siga as instruções em seu [README.md](./frontend/README.md).
+-   **Para o Backend:** Navegue até a pasta `backend` e siga as instruções em seu [README.md](./backend/README.md).
+
+##  Decisão de Arquitetura e Desafio
+
+A escolha das tecnologias foi pensada para otimizar a produtividade e a performance:
+
+-   **Next.js (Frontend):** Optei pelo Next.js por sua excelente experiência de desenvolvimento, renderização otimizada (SSR/SSG) e ecossistema robusto, que facilitam a criação de interfaces ricas e performáticas.
+-   **Fastify (Backend):** No backend, o Fastify foi escolhido por seu alto desempenho e baixo overhead. A integração nativa com Zod para validação de esquemas e a geração automática de documentação com Swagger agilizam o desenvolvimento e garantem a clareza da API.
+
+O principal desafio técnico foi a integração com a API do Gemini, especificamente em como estruturar e processar os dados recebidos para formatá-los de maneira coesa e útil no plano de aula final. A escolha do modelo mais adequado e a manipulação das informações geradas foram pontos-chave superados durante o desenvolvimento.
