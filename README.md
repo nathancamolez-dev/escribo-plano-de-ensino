@@ -37,4 +37,8 @@ A escolha das tecnologias foi pensada para otimizar a produtividade e a performa
 -   **Next.js (Frontend):** Optei pelo Next.js por sua excelente experiência de desenvolvimento, renderização otimizada (SSR/SSG) e ecossistema robusto, que facilitam a criação de interfaces ricas e performáticas.
 -   **Fastify (Backend):** No backend, o Fastify foi escolhido por seu alto desempenho e baixo overhead. A integração nativa com Zod para validação de esquemas e a geração automática de documentação com Swagger agilizam o desenvolvimento e garantem a clareza da API.
 
+A escolha do Gemini-flash como modelo de geração foi motivada pela sua eficiência em criação de respostas. Por ser um modelo que utliza a técnica de processo de pensamento ele consegue formular melhores respostas em um tempo menor.
+
 O principal desafio técnico foi a integração com a API do Gemini, especificamente em como estruturar e processar os dados recebidos para formatá-los de maneira coesa e útil no plano de aula final. A escolha do modelo mais adequado e a manipulação das informações geradas foram pontos-chave superados durante o desenvolvimento.
+
+
